@@ -200,6 +200,7 @@ All Retrieval-Augmented Generation notebooks, grouped by type.
 |---|---|---|
 | [GraphMyDoc](https://github.com/05satyam/AI-ML/blob/main/demo_applications/graph_based_applications/graph_my_doc.ipynb) | Build doc knowledge graphs | All Levels |
 | [GraphNavAI](https://github.com/05satyam/AI-ML/blob/main/demo_applications/graph_based_applications/graph_nav.ipynb) | Navigate knowledge as graph | All Levels |
+| [GraphRAG Hands-On](https://github.com/05satyam/AI-ML/tree/main/interview-prep/graph_rag_hands_on) | Retrieval beyond vector search: graph walk + agentic loop (no API key for the core) | All Levels |
 
 ---
 
