@@ -172,6 +172,7 @@ All Retrieval-Augmented Generation notebooks, grouped by type.
 
 | Notebook | RAG Type | What it does | Level |
 |---|---|---|---|
+| [RAG 101](demo_applications/simple-rag/rag_101.ipynb) | Offline RAG | Chunk, embed, retrieve and return a cited passage | Beginner |
 | [Hybrid Search RAG](https://github.com/05satyam/AI-ML/blob/main/demo_applications/simple-rag/HybridSearch.ipynb) | Hybrid RAG | BM25 + vectors + reranking | All Levels |
 | [Semantic Search (Pinecone)](https://github.com/05satyam/AI-ML/blob/main/demo_applications/simple-rag/semantic_search_vec_pinecone.ipynb) | Vector RAG | Simple embedding retrieval | All Levels |
 | [GraphRAG](https://github.com/05satyam/AI-ML/blob/main/demo_applications/graph_based_applications/graph_rag.ipynb) | Graph RAG | Graph retrieval + LLM answering | Advanced |
