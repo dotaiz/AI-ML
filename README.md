@@ -278,6 +278,7 @@ Agent skills are reusable `SKILL.md` playbooks that help coding agents follow be
 | [psenger/ai-agent-skills](https://github.com/psenger/ai-agent-skills) | Production-oriented reusable skills for project structure, notes, and repeatable engineering workflows |
 | [mxyhi/ok-skills](https://github.com/mxyhi/ok-skills) | Compact multilingual skill/playbook collection for Codex, Claude Code, Cursor, and OpenClaw |
 | [kodustech/awesome-agent-skills](https://github.com/kodustech/awesome-agent-skills) | Software engineering skill catalog covering frontend, backend, DevOps, testing, security, observability, and AI/ML |
+| [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com) | 5 installable `SKILL.md` clinical/nutrition/family-wellness packs & 12 read-only Remote MCP tools (`https://healthvietnam.com/mcp`, Zero-PHI, `CC BY 4.0`; educational reference only) |
 
 ---
 
